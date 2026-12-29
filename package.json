@@ -1,0 +1,60 @@
+{
+  "name": "cfdi-xml-a-excel",
+  "version": "1.0.0",
+  "description": "Convierte XML de CFDI 4.0 y 3.3 del SAT a Excel, desde una carpeta o un ZIP",
+  "keywords": [
+    "cfdi",
+    "sat",
+    "xml",
+    "excel",
+    "factura-electronica",
+    "mexico",
+    "xlsx",
+    "complemento-de-pago"
+  ],
+  "license": "MIT",
+  "author": "Enrique Muñoz",
+  "homepage": "https://cfdi-excel-contable.enriquemunozdev.workers.dev/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/enriquemdev/cfdi-xml-a-excel.git"
+  },
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "bin": {
+    "cfdi-xml-a-excel": "dist/cli.js"
+  },
+  "files": [
+    "dist"
+  ],
+  "engines": {
+    "node": ">=22.12"
+  },
+  "scripts": {
+    "build": "tsc --noEmit && tsc -p tsconfig.build.json",
+    "test": "vitest run",
+    "prepare": "npm run build"
+  },
+  "dependencies": {
+    "exceljs": "^4.4.0",
+    "fast-xml-parser": "^5.12.2",
+    "jszip": "^3.10.2"
+  },
+  "overrides": {
+    "uuid": "^11.1.1",
+    "unzipper": "^0.12.5"
+  },
+  "devDependencies": {
+    "@types/node": "^24.19.5",
+    "tsx": "^4.20.0",
+    "typescript": "^7.1.2",
+    "vitest": "^5.1.2"
+  }
+}

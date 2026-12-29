@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<cfdi:Comprobante xmlns:cfdi="http://www.sat.gob.mx/cfd/3" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" Version="3.3" Serie="B" Folio="0009" Fecha="2021-06-15T08:30:00" Sello="U0VMTE8=" FormaPago="99" NoCertificado="30001000000400002434" Certificado="Q0VSVA==" SubTotal="1500.00" Moneda="MXN" Total="1660.00" TipoDeComprobante="I" MetodoPago="PPD" LugarExpedicion="37160">
+  <cfdi:Emisor Rfc="EKU9003173C9" Nombre="EMPRESA DEMO DEL BAJIO" RegimenFiscal="601"/>
+  <cfdi:Receptor Rfc="H&amp;E951128469" Nombre="HERRERIA &amp; EL&#201;CTRICOS FICTICIOS" UsoCFDI="G03"/>
+  <cfdi:Conceptos>
+    <cfdi:Concepto ClaveProdServ="01010101" NoIdentificacion="00045" Cantidad="2" ClaveUnidad="H87" Unidad="Pieza" Descripcion="Producto gravado &quot;especial&quot;" ValorUnitario="500.00" Importe="1000.00">
+      <cfdi:Impuestos>
+        <cfdi:Traslados>
+          <cfdi:Traslado Base="1000.00" Impuesto="002" TipoFactor="Tasa" TasaOCuota="0.160000" Importe="160.00"/>
+        </cfdi:Traslados>
+      </cfdi:Impuestos>
+    </cfdi:Concepto>
+    <cfdi:Concepto ClaveProdServ="86121500" Cantidad="1" ClaveUnidad="E48" Descripcion="Servicio exento" ValorUnitario="500.00" Importe="500.00">
+      <cfdi:Impuestos>
+        <cfdi:Traslados>
+          <cfdi:Traslado Base="500.00" Impuesto="002" TipoFactor="Exento"/>
+        </cfdi:Traslados>
+      </cfdi:Impuestos>
+    </cfdi:Concepto>
+  </cfdi:Conceptos>
+  <cfdi:Impuestos TotalImpuestosTrasladados="160.00">
+    <cfdi:Traslados>
+      <cfdi:Traslado Impuesto="002" TipoFactor="Tasa" TasaOCuota="0.160000" Importe="160.00"/>
+    </cfdi:Traslados>
+  </cfdi:Impuestos>
+  <cfdi:Complemento>
+    <tfd:TimbreFiscalDigital xmlns:tfd="http://www.sat.gob.mx/TimbreFiscalDigital" xsi:schemaLocation="http://www.sat.gob.mx/TimbreFiscalDigital http://www.sat.gob.mx/sitio_internet/cfd/TimbreFiscalDigital/TimbreFiscalDigitalv11.xsd" Version="1.1" UUID="aaaa1111-0000-4000-8000-000000000033" FechaTimbrado="2021-06-15T08:31:02" RfcProvCertif="SPR190613I52" SelloCFD="U0VMTE8gREUgREVNT1NUUkFDSU9O" NoCertificadoSAT="30001000000500003456" SelloSAT="U0VMTE8gREUgREVNT1NUUkFDSU9O"/>
+  </cfdi:Complemento>
+</cfdi:Comprobante>

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<cfdi:Comprobante xmlns:cfdi="http://www.sat.gob.mx/cfd/4" xmlns:pago20="http://www.sat.gob.mx/Pagos20" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" Version="4.0" Serie="P" Folio="0015" Fecha="2026-11-10T10:00:00" Sello="U0VMTE8gREUgREVNT1NUUkFDSU9O" NoCertificado="30001000000500003416" Certificado="Q0VSVElGSUNBRE8gREUgREVNTw==" SubTotal="0" Moneda="XXX" Total="0" TipoDeComprobante="P" Exportacion="01" LugarExpedicion="37160">
+  <cfdi:Emisor Rfc="EKU9003173C9" Nombre="EMPRESA DEMO DEL BAJIO" RegimenFiscal="601"/>
+  <cfdi:Receptor Rfc="XIA190128J61" Nombre="XENON DEMOSTRACION" DomicilioFiscalReceptor="76343" RegimenFiscalReceptor="601" UsoCFDI="CP01"/>
+  <cfdi:Conceptos>
+    <cfdi:Concepto ClaveProdServ="84111506" Cantidad="1" ClaveUnidad="ACT" Descripcion="Pago" ValorUnitario="0" Importe="0" ObjetoImp="01"/>
+  </cfdi:Conceptos>
+  <cfdi:Complemento>
+    <pago20:Pagos Version="2.0">
+      <pago20:Totales TotalTrasladosBaseIVA16="25000.00" TotalTrasladosImpuestoIVA16="4000.00" MontoTotalPagos="29000.00"/>
+      <pago20:Pago FechaPago="2026-11-09T12:00:00" FormaDePagoP="03" MonedaP="MXN" TipoCambioP="1" Monto="29000.00">
+        <pago20:DoctoRelacionado IdDocumento="de300000-0000-4000-8000-000000000002" Serie="A" Folio="0102" MonedaDR="MXN" EquivalenciaDR="1" NumParcialidad="1" ImpSaldoAnt="29000.00" ImpPagado="29000.00" ImpSaldoInsoluto="0.00" ObjetoImpDR="02">
+          <pago20:ImpuestosDR>
+            <pago20:TrasladosDR>
+              <pago20:TrasladoDR BaseDR="25000.00" ImpuestoDR="002" TipoFactorDR="Tasa" TasaOCuotaDR="0.160000" ImporteDR="4000.00"/>
+            </pago20:TrasladosDR>
+          </pago20:ImpuestosDR>
+        </pago20:DoctoRelacionado>
+        <pago20:ImpuestosP>
+          <pago20:TrasladosP>
+            <pago20:TrasladoP BaseP="25000.00" ImpuestoP="002" TipoFactorP="Tasa" TasaOCuotaP="0.160000" ImporteP="4000.00"/>
+          </pago20:TrasladosP>
+        </pago20:ImpuestosP>
+      </pago20:Pago>
+    </pago20:Pagos>
+    <tfd:TimbreFiscalDigital xmlns:tfd="http://www.sat.gob.mx/TimbreFiscalDigital" xsi:schemaLocation="http://www.sat.gob.mx/TimbreFiscalDigital http://www.sat.gob.mx/sitio_internet/cfd/TimbreFiscalDigital/TimbreFiscalDigitalv11.xsd" Version="1.1" UUID="DE300000-0000-4000-8000-000000000007" FechaTimbrado="2026-11-10T10:00:42" RfcProvCertif="SPR190613I52" SelloCFD="U0VMTE8gREUgREVNT1NUUkFDSU9O" NoCertificadoSAT="30001000000500003456" SelloSAT="U0VMTE8gREUgREVNT1NUUkFDSU9O"/>
+  </cfdi:Complemento>
+</cfdi:Comprobante>

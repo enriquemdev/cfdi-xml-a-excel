@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<cfdi:Comprobante xmlns:cfdi="http://www.sat.gob.mx/cfd/4" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.sat.gob.mx/cfd/4 http://www.sat.gob.mx/sitio_internet/cfd/4/cfdv40.xsd" Version="4.0" Serie="A" Folio="0102" Fecha="2026-10-12T12:30:00" Sello="U0VMTE8gREUgREVNT1NUUkFDSU9O" FormaPago="99" NoCertificado="30001000000500003416" Certificado="Q0VSVElGSUNBRE8gREUgREVNTw==" CondicionesDePago="Crédito 30 días" SubTotal="25000.00" Moneda="MXN" Total="29000.00" TipoDeComprobante="I" Exportacion="01" MetodoPago="PPD" LugarExpedicion="37160">
+  <cfdi:Emisor Rfc="EKU9003173C9" Nombre="EMPRESA DEMO DEL BAJIO" RegimenFiscal="601"/>
+  <cfdi:Receptor Rfc="XIA190128J61" Nombre="XENON DEMOSTRACION" DomicilioFiscalReceptor="76343" RegimenFiscalReceptor="601" UsoCFDI="G03"/>
+  <cfdi:Conceptos>
+    <cfdi:Concepto ClaveProdServ="81112200" NoIdentificacion="SRV-02" Cantidad="1" ClaveUnidad="E48" Unidad="Servicio" Descripcion="Póliza anual de mantenimiento de software" ValorUnitario="25000.00" Importe="25000.00" ObjetoImp="02">
+      <cfdi:Impuestos>
+        <cfdi:Traslados>
+          <cfdi:Traslado Base="25000.00" Impuesto="002" TipoFactor="Tasa" TasaOCuota="0.160000" Importe="4000.00"/>
+        </cfdi:Traslados>
+      </cfdi:Impuestos>
+    </cfdi:Concepto>
+  </cfdi:Conceptos>
+  <cfdi:Impuestos TotalImpuestosTrasladados="4000.00">
+    <cfdi:Traslados>
+      <cfdi:Traslado Base="25000.00" Impuesto="002" TipoFactor="Tasa" TasaOCuota="0.160000" Importe="4000.00"/>
+    </cfdi:Traslados>
+  </cfdi:Impuestos>
+  <cfdi:Complemento>
+    <tfd:TimbreFiscalDigital xmlns:tfd="http://www.sat.gob.mx/TimbreFiscalDigital" xsi:schemaLocation="http://www.sat.gob.mx/TimbreFiscalDigital http://www.sat.gob.mx/sitio_internet/cfd/TimbreFiscalDigital/TimbreFiscalDigitalv11.xsd" Version="1.1" UUID="DE300000-0000-4000-8000-000000000002" FechaTimbrado="2026-10-12T12:30:42" RfcProvCertif="SPR190613I52" SelloCFD="U0VMTE8gREUgREVNT1NUUkFDSU9O" NoCertificadoSAT="30001000000500003456" SelloSAT="U0VMTE8gREUgREVNT1NUUkFDSU9O"/>
+  </cfdi:Complemento>
+  <cfdi:Addenda>
+    <DatosEntrega numeroOrden="4500012873" proveedor="100482"/>
+  </cfdi:Addenda>
+</cfdi:Comprobante>

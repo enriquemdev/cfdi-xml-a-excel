@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<cfdi:Comprobante xmlns:cfdi="http://www.sat.gob.mx/cfd/3" xmlns:pago10="http://www.sat.gob.mx/Pagos" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" Version="3.3" Serie="P" Folio="0002" Fecha="2021-07-10T10:00:00" Sello="U0VMTE8gREUgREVNT1NUUkFDSU9O" NoCertificado="30001000000500003416" Certificado="Q0VSVElGSUNBRE8gREUgREVNTw==" SubTotal="0" Moneda="XXX" Total="0" TipoDeComprobante="P" LugarExpedicion="37160">
+  <cfdi:Emisor Rfc="EKU9003173C9" Nombre="EMPRESA DEMO DEL BAJIO" RegimenFiscal="601"/>
+  <cfdi:Receptor Rfc="XIA190128J61" Nombre="XENON DEMOSTRACION" UsoCFDI="P01"/>
+  <cfdi:Conceptos>
+    <cfdi:Concepto ClaveProdServ="84111506" Cantidad="1" ClaveUnidad="ACT" Descripcion="Pago" ValorUnitario="0" Importe="0"/>
+  </cfdi:Conceptos>
+  <cfdi:Complemento>
+    <pago10:Pagos Version="1.0">
+      <pago10:Pago FechaPago="2021-07-09T12:00:00" FormaDePagoP="03" MonedaP="MXN" Monto="1000.00">
+        <pago10:DoctoRelacionado IdDocumento="aaaa1111-0000-4000-8000-000000000033" Serie="B" Folio="0009" MonedaDR="MXN" MetodoDePagoDR="PPD" NumParcialidad="2" ImpSaldoAnt="1500.00" ImpPagado="1000.00" ImpSaldoInsoluto="500.00"/>
+      </pago10:Pago>
+    </pago10:Pagos>
+    <tfd:TimbreFiscalDigital xmlns:tfd="http://www.sat.gob.mx/TimbreFiscalDigital" xsi:schemaLocation="http://www.sat.gob.mx/TimbreFiscalDigital http://www.sat.gob.mx/sitio_internet/cfd/TimbreFiscalDigital/TimbreFiscalDigitalv11.xsd" Version="1.1" UUID="aaaa1111-0000-4000-8000-000000000010" FechaTimbrado="2021-07-10T10:00:42" RfcProvCertif="SPR190613I52" SelloCFD="U0VMTE8gREUgREVNT1NUUkFDSU9O" NoCertificadoSAT="30001000000500003456" SelloSAT="U0VMTE8gREUgREVNT1NUUkFDSU9O"/>
+  </cfdi:Complemento>
+</cfdi:Comprobante>
